@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; margin: 20px; line-height: 1.4; }
+.container { max-width: 900px; margin: 0 auto; }
+.form-container { background: #f7f7f7; padding: 15px; border-radius: 6px; margin-bottom: 16px; }
+.form-container input { display: block; margin: 6px 0; padding: 8px; width: 100%; max-width: 400px; }
+.actions { margin: 10px 0; }
+.search-remove-container { display: flex; gap: 12px; margin-top: 12px; }
+.item { border: 1px solid #ddd; padding: 8px; margin-bottom: 8px; border-radius: 4px; }
+#message-area { margin: 8px 0; min-height: 18px; }

@@ -1,0 +1,58 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart Management</title>
+
+    <!-- jQuery CDN -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <div class="container">
+        <h1>Cart Management System</h1>
+
+        <div class="form-container">
+            <h2>Add/Manage Products</h2>
+            <form id="product-form">
+                {% csrf_token %}
+                <input type="text" id="name" placeholder="Product Name" required>
+                <input type="number" id="price" placeholder="Price" required>
+                <input type="date" id="mfd" placeholder="Manufacturing Date" required>
+                <input type="text" id="brand_name" placeholder="Brand Name" required>
+                <button type="submit">Add Item</button>
+            </form>
+
+            <div class="actions">
+                <button id="show-items">Display All Items</button>
+                <button id="clear-cart">Exit (Clear Cart)</button>
+            </div>
+
+            <div class="search-remove-container">
+                <div class="search-box">
+                    <input type="text" id="search-name" placeholder="Search by name...">
+                    <button id="search-btn">Search</button>
+                </div>
+                <div class="remove-box">
+                    <input type="number" id="remove-id" placeholder="Enter ID to remove...">
+                    <button id="remove-btn">Remove</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="message-area"></div>
+
+        <div class="cart-display">
+            <h2>Cart Items</h2>
+            <div id="item-list">
+                <p>Your cart is empty. Add items or click "Display All Items".</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="{% static 'js/ajax_script.js' %}"></script>
+</body>
+</html>
